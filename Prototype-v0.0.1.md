@@ -1,8 +1,11 @@
+## Goals
+1. The game aims to ease chemistry learning. As such, all chemistry definitions, concepts and phenomena referenced in the game _must_ be accurate, and all gameplay mechanics based on chemistry _must_ be accurate (must in the [RFC2219 sense](https://datatracker.ietf.org/doc/html/rfc2119))
+
+
 ## Base definitions
 1. Name of the game is pending. "Chemistry-game" will be used temporarily.
 2. Chemistry-game is a multiplayer, adversarial game. (instead of cooperative)
 3. The game is based on rounds, where after each round there is a single winner.
-4. The game aims to ease chemistry learning. As such, all chemistry definitions, concepts and phenomena referenced in the game must be accurate, and all gameplay mechanics based on chemistry must be accurate.
 
 ## Gameplay elements
 1. The game is played with cards.
