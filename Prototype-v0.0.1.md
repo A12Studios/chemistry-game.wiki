@@ -1,6 +1,10 @@
-## Goals
-1. The game aims to ease chemistry learning. As such, all chemistry definitions, concepts and phenomena referenced in the game _must_ be accurate, and all gameplay mechanics based on chemistry _must_ be accurate (must in the [RFC2219 sense](https://datatracker.ietf.org/doc/html/rfc2119))
+## Tenets
+In strict order.
 
+1. The game aims to ease chemistry learning. As such, all chemistry definitions, concepts and phenomena referenced in the game _must_ be accurate, and all gameplay mechanics based on chemistry _must_ be accurate (must in the [RFC2219 sense](https://datatracker.ietf.org/doc/html/rfc2119))
+1. The game _should_ be fun. The assumption is the more you play the likelier you'll learn chemistry, just by repetition
+1. The game dynamics _should_ prevent a dynamic where a single player tells everyone else what to do (this is not fun)
+1. The game _should not_ allow a single person to dominate the gameplay (unless it's fun for everyone)
 
 ## Base definitions
 1. Name of the game is pending. "Chemistry-game" will be used temporarily.
